@@ -1,0 +1,89 @@
+body {
+    background-color: rgba(248, 170, 170, 0.504);
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+}
+
+.display div{
+    background-color: crimson;
+    width: 50px;
+    height: 50px;
+}
+
+.display span{
+    background-color: blue;
+}
+
+.display1 div{
+    background-color: crimson;
+    display: inline;
+}
+
+.display1 span{
+    background-color: blue;
+    display: inline;
+}
+
+.display2 div {
+    background-color: crimson;
+    width: 50px;
+    height: 50px;
+}
+
+.display2 span {
+    background-color: blue;
+    display: block;
+    width: 50px;
+    height: 50px;
+}
+
+.display3 div {
+    background-color: crimson;
+    width: 50px;
+    height: 50px;
+}
+
+.display3 span {
+    background-color: blue;
+    display: none;
+    width: 50px;
+    height: 50px;
+}
+
+.display4 {
+    display: grid;
+}
+
+.display4 div {
+    background-color: crimson;
+    display :grid;
+    width: 50px;
+    height: 50px;
+}
+
+.display4 span {
+    background-color: blue;
+    display: grid;
+    width: 60px;
+    height: 50px;
+}
+
+.display5 {
+    display: flex;
+}
+
+.display5 div {
+    background-color: crimson;
+    display : flex;
+    width: 50px;
+    height: 50px;
+}
+
+.display5 span {
+    background-color: blue;
+    display: flex;
+    width: 60px;
+    height: 50px;
+}
